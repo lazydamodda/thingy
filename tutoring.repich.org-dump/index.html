@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>SillyCat Hub</title>
+    <link rel="icon" href="/stuff/logo.png">
+    <link rel="manifest" href="manifest.json"/>
+    <link rel="stylesheet" href="/stuff/css/styles.css">
+    <link rel="stylesheet" href="/stuff/css/alert.css">
+    
+    <script src="/stuff/js/loading.js"></script>
+    <script src="/stuff/js/settings.js"></script>
+    <script src="/stuff/js/moresettings.js"></script>
+    <script src="/stuff/js/alert.js"></script>
+    <script src="/stuff/js/messages.js"></script>
+
+    <meta property="og:title" content="SillyCat Hub">
+    <meta property="og:site_name" content="SillyCat Hub"/>
+    <meta name="theme-color" content="#00ffa6">
+    <meta name="msapplication-TileColor" content="#00ffa6">
+    <meta property="og:image" content="/stuff/logo.png">
+    <meta name="description" content="SillyCat Hub - Unblocked games, proxies, and more!">
+
+    <style>
+        body {
+            cursor: url('https://cur.cursors-4u.com/cursors/cur-9/cur817.png') 16 16, default !important;
+        }
+        a:hover, button:hover, img:hover, .headericons:hover {
+            cursor: url('https://cur.cursors-4u.com/cursors/cur-9/cur817.png') 16 16, pointer !important;
+        }
+    </style>
+</head>
+<body>
+
+    <div id="loading-screen">
+        <div class="spinner">
+            <div></div>   
+            <div></div>    
+            <div></div>    
+            <div></div>     
+        </div>
+        <br><br><br>              
+        <h1 id="messageforyou">Loading your education...</h1>
+        <div id="dabottom">
+            <h2 id="elementcounter"></h2>
+            <h1><a onclick="loadthething()" id="skiploading" style="display: none">skip loading</a></h1>
+        </div>
+        <div id="loadingbar"></div>
+    </div>
+
+    <div id="header">
+        <img class="headericons" style="transform: scale(1.4); width: 42px; height: 42px;" 
+             src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='%23ffffff'%3E%3Cpath d='M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm0 18c-4.41 0-8-3.59-8-8s3.59-8 8-8 8 3.59 8 8-3.59 8-8 8zm-1-13h2v6h-2zm0 8h2v2h-2z'/%3E%3C/svg%3E" 
+             onclick="window.location.href='/';">
+
+        <div class="right">
+            <img class="headericons" src="/stuff/icons/calc.svg" onclick="window.location.href='/math/';">
+            <img class="headericons" src="/stuff/icons/border-all-solid.svg" onclick="window.location.href='/reading/';">
+            <img class="headericons" src="/stuff/icons/plus-solid.svg" onclick="window.location.href='/extras.html';">
+        </div>
+    </div>
+
+    <div class="message-box" id="messageBox"></div>
+
+    <div id="roddyricchboxhome" style="z-index: 9997">
+        <h1 id="maintitle">SillyCat Hub</h1>
+        <br>
+        
+        <form autocomplete="off" id="shutitchicken">
+            <input autocomplete="false" name="hidden" type="hidden" style="display:none;">
+            <input id="teacher-lookup" type="text" placeholder="Search anything..." class="form__input">
+        </form>
+        
+        <br><br>
+        <a href="privacy.html">privacy policy</a>
+    </div>
+
+    <div id="footer">
+        <p id="online">online users:</p>
+        <div class="right">
+            <img class="headericons" src="/stuff/icons/settings.png" onclick="window.location.href='/settings.html';">
+            <img class="headericons" id="userpfp" src="/stuff/icons/user.png" style="border-radius: 100%;" onclick="window.location.href='/profile/';">
+        </div>
+    </div>
+
+    <img id="cornerimage" src="/stuff/themes/teto/teto.png">
+    <div id="lowtaperfade"></div>
+    <div id="teacher-setup-dialogs-container"></div>
+
+    <script src="/stuff/js/particles.js"></script>
+    <script src="/app.js"></script>
+    <script src="/stuff/js/frontpage.js"></script>
+    <script src="/frog/bundle.js" defer></script>
+    <script src="/frog/config.js?cdn" defer></script>
+
+    <script>
+        document.getElementById("maintitle").innerText = "SillyCat Hub";
+    </script>
+
+</body>
+</html>
